@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi there, I'm Abrar from Varanasi 👋 🚢
 
-<!--
-**mohdabrar64555-hue/mohdabrar64555-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔭 **Class 10th - CBSE | Future Merchant Navy Officer**
+- 🌱 **Currently Learning: AI Coding on Android Phone**
+- 💻 **Tools:** Pydroid 3, Google Colab, GitHub Mobile
+- ⚓ **Dream:** Merchant Navy + AI Engineer
 
-Here are some ideas to get you started:
+### 🚀 My Projects
+- [my-first-ai](https://github.com/mohdabrar64555-hue/my-first-ai) - My first code
+- [ship-detector-ai](https://github.com/mohdabrar64555-hue/shup-detector-ai) - AI that detects ships
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔥 Built Entirely On Mobile Phone!
+
+> "From Varanasi Ghats to Global Seas with AI"
